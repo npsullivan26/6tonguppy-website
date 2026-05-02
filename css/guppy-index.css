@@ -1,0 +1,55 @@
+/** @format */
+
+@media only screen and (min-width: 850px) {
+	.guppy-header-home-page {
+		background-image: url("../assets/images/icons-logos/guppy-header-logo.png");
+		background-repeat: no-repeat;
+		background-color: transparent;
+		height: 400px;
+		text-align: center;
+		margin: auto;
+	}
+}
+
+@media only screen and (max-width: 849px) {
+	.kpi-header-home-page {
+		background-image: url("../assets/images/icons-logos/guppy-header-logo-mobile.png");
+		background-repeat: no-repeat;
+		background-color: transparent;
+		height: 200px;
+		text-align: center;
+		margin: auto;
+	}
+}
+
+.mission-statement {
+	text-align: center;
+	margin: auto;
+}
+
+.mission-statement-text {
+	font-size: 2.5rem;
+	font-weight: 500;
+	text-align: center;
+	margin: auto;
+	padding: 7% 0 7% 0;
+}
+
+@media only screen and (max-width: 849px) {
+	.mission-statement-text {
+		font-size: 1.5rem;
+		font-weight: normal;
+	}
+}
+
+.mission-statement-body {
+	font-size: 2rem;
+	font-weight: 500;
+	padding-top: 10px;
+}
+
+@media only screen and (max-width: 849px) {
+	.mission-statement-body {
+		font-size: 1.4rem;
+	}
+}

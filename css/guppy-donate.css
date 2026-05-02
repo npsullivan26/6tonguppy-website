@@ -1,0 +1,17 @@
+/** @format */
+
+.guppy-donate-icon-list {
+	display: inline-block;
+	text-align: center;
+	margin: auto;
+}
+
+.guppy-donate-icon-list-item {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+}
+
+.guppy-donate-app-link {
+	text-decoration: none;
+}

@@ -1,0 +1,10 @@
+{
+  "experimentalTernaries": true,
+  "insertPragma": true,
+  "quoteProps": "consistent",
+  "semi": true,
+  "singleAttributePerLine": true,
+  "tabWidth": 4,
+  "trailingComma": "none",
+  "useTabs": true
+}
